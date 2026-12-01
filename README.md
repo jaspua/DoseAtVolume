@@ -1,4 +1,4 @@
-# DoseToVolume
+# DoseAtVolume
 
 An Eclipse Scripting API (ESAPI) plugin for Varian Eclipse **v15** that reports the dose to an absolute volume, **D(x cc)**, for one or many structures and one or many volumes at once, read directly from the cumulative DVH. Results are shown in **cGy** and can be pasted straight into Excel.
 
